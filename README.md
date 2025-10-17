@@ -1,17 +1,98 @@
+<!--
+Profile README for: Maxim Ciubari (liemacs)
+Feel free to tweak sections, badges, and project cards.
+-->
+
 <h1 align="center">Hi 👋, I'm Maxim Ciubari</h1>
-<h3 align="center">A passionate frontend developer and DevOps</h3>
+<h3 align="center">Frontend Developer · DevOps · Laravel · AI/ML</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=liemacs&label=Profile%20views&color=0e75b6&style=flat" alt="liemacs" /> </p>
-
-- 📫 How to reach me **maxim.ciubari@outlook.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ciub-max" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ciub-max" height="30" width="40" /></a>
-<a href="https://instagram.com/liemacs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="liemacs" height="30" width="40" /></a>
+<p align="center">
+  <a href="mailto:maxim.ciubari@outlook.com"><img src="https://img.shields.io/badge/Email-maxim.ciubari%40outlook.com-0a66c2?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/ciub-max" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ciub--max-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://instagram.com/liemacs" target="_blank"><img src="https://img.shields.io/badge/Instagram-liemacs-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <img src="https://komarev.com/ghpvc/?username=liemacs&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=liemacs&show_icons=true&locale=en&layout=compact" alt="liemacs" /></p>
+### 🚀 About me
+- I build **fast, accessible** frontends and automate delivery with **CI/CD**.
+- I ship production apps with **React / JS/TS / Laravel**, containerized via **Docker** and orchestrated on **Kubernetes**.
+- I enjoy integrating **LLMs/AI** features and data workflows (healthcare, sports analytics).
+- Currently open to **freelance/contract** collaborations.
+
+---
+
+### 🧰 Tech stack
+**Frontend**
+  
+`React` · `JavaScript` · `TypeScript` · `HTML5` · `CSS3` · `Sass` · `Bootstrap`  
+**Backend**
+
+`Node.js` · `PHP` · `Laravel` · `REST` · `MongoDB` · `MySQL` · `MS SQL`  
+**DevOps**
+
+`Docker` · `Kubernetes` · `Jenkins` · `GitHub Actions` · `AWS / GCP / Azure` · `Nginx` · `Linux`  
+**Tools & Design**
+
+`Git / GitLab` · `Figma` · `Adobe Illustrator` · `Photoshop` · `Postman`
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61dafb" />
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-ff2d20?logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-43853d?logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326ce5?logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-d24939?logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232f3e?logo=amazonaws&logoColor=ff9900" />
+  <img src="https://img.shields.io/badge/GCP-1a73e8?logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078d4?logo=microsoftazure&logoColor=white" />
+</p>
+
+---
+
+### 🧩 What I do
+- **Frontend engineering**: component systems, performance budgets, a11y, SSR/CSR.
+- **API & Backend**: Laravel / Node services, auth, RBAC, data modeling, caching.
+- **DevOps**: Dockerized workflows, k8s deployments, IaC-lite, zero-downtime releases.
+- **ML/AI**: LLM integrations, prompt tooling, basic model serving & pipelines.
+
+---
+
+### 🏗️ Featured work
+> Pinned repos auto-update from your profile. Replace the examples below with your own.
+
+<a href="https://github.com/liemacs" target="_blank">
+  <img src="https://img.shields.io/badge/See%20my%20repos-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Example pinned cards (change repo names or remove if you prefer GitHub’s native “Pinned” section) -->
+<p>
+  <a href="https://github.com/liemacs/portfolio" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=liemacs&repo=portfolio&theme=default&hide_border=true" />
+  </a>
+  <a href="https://github.com/liemacs/devops-starter" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=liemacs&repo=devops-starter&theme=default&hide_border=true" />
+  </a>
+</p>
+
+---
+
+### 📊 Stats & activity
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=liemacs&show_icons=true&include_all_commits=true&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liemacs&layout=compact&hide_border=true" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=liemacs&hide_border=true" />
+</p>
+
+---
+
+### 🤝 Let’s collaborate
+- 📫 **maxim.ciubari@outlook.com**  
+- 💼 **LinkedIn:** <a href="https://linkedin.com/in/ciub-max" target="_blank">ciub-max</a>  
+- 📷 **Instagram:** <a href="https://instagram.com/liemacs" target="_blank">@liemacs</a>
+
+> I’m happy to jump on projects needing **clean UI, solid APIs, and reliable DevOps**.
